@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lambunao AquaLink - Water Stations</title>
+    <link rel="stylesheet" href="stations.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="home.html" class="logo">
+            <img src="images/logo.png" alt="AquaLink">AquaLink</a>
+
+        <button class="menu-button" id="menuButton">☰</button>
+
+        <nav id="navigation">
+            <a href="home.html">🏠Home</a>
+            <a href="stations.html" class="active">💧Water Stations</a>
+            <a href="index.html">👤Log In</a>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <h1>Water Station Directory</h1>
+        <p>Find water-refilling stations in Lambunao, Iloilo.</p>
+    </section>
+
+    <main class="directory">
+
+        <div class="search-area">
+            <input type="text" id="searchInput" placeholder="Search water station...">
+            <button id="searchButton">Search</button>
+        </div>
+
+        <p class="result-count" id="resultCount"></p>
+
+        <div class="station-grid" id="stationGrid">
+
+            <article class="station-card" data-name="Lambu-Pure Water Refilling Station">
+                <img src="images/lambu-pure.jpg" alt="Lambu-Pure">
+                <div class="card-content">
+                    <h2>Lambu-Pure Water Refilling Station</h2>
+                    <p>📍 Lambunao, Iloilo</p>
+                    <a href="details.html?station=lambu-pure">View Details</a>
+                </div>
+            </article>
+
+            <article class="station-card" data-name="Tinagong Dagat Purified Water">
+                <img src="images/tinagong-dagat.jpg" alt="Tinagong Dagat">
+                <div class="card-content">
+                    <h2>Tinagong Dagat Purified Water</h2>
+                    <p>📍 Poblacion Ilawod, Lambunao</p>
+                    <a href="details.html?station=tinagong-dagat">View Details</a>
+                </div>
+            </article>
+
+            <article class="station-card" data-name="Seepage Drop Water Refilling Station">
+                <img src="images/seepage-drop.jpg" alt="Seepage Drop">
+                <div class="card-content">
+                    <h2>Seepage Drop Water Refilling Station</h2>
+                    <p>📍 Lambunao, Iloilo</p>
+                    <a href="details.html?station=seepage-drop">View Details</a>
+                </div>
+            </article>
+
+            <article class="station-card" data-name="Vincezaint-Aquaflow Water Refilling Station">
+                <img src="images/vincezaint-aquaflow.jpg" alt="Vincezaint Aquaflow">
+                <div class="card-content">
+                    <h2>Vincezaint-Aquaflow Water Refilling Station</h2>
+                    <p>📍 Zone 1, Barangay Pughanan</p>
+                    <a href="details.html?station=vincezaint-aquaflow">View Details</a>
+                </div>
+            </article>
+
+            <article class="station-card" data-name="Aqua Sure Water Station">
+                <img src="images/aqua-sure.jpg" alt="Aqua Sure">
+                <div class="card-content">
+                    <h2>Aqua Sure Water Station</h2>
+                    <p>📍 Lambunao-Pototan Road</p>
+                    <a href="details.html?station=aqua-sure">View Details</a>
+                </div>
+            </article>
+
+            <article class="station-card" data-name="A&N Water Refilling Station">
+                <img src="images/a-and-n.jpg" alt="A and N Water Station">
+                <div class="card-content">
+                    <h2>A&N Water Refilling Station</h2>
+                    <p>📍 Lambunao, Iloilo</p>
+                    <a href="details.html?station=a-and-n">View Details</a>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="noResults">No water stations found.</p>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Lambunao AquaLink | Water Station Directory</p>
+        <a href="home.html">Back to Home</a>
+    </footer>
+
+    <script src="stations.js"></script>
+</body>
+
+</html>

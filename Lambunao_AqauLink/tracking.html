@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaLink - Order Tracking</title>
+    <link rel="stylesheet" href="tracking.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="home.html" class="logo">
+            <img src="images/logo.png" alt="AquaLink">AquaLink
+        </a>
+
+        <button class="menu-button" id="menuButton">☰</button>
+
+        <nav id="navigation">
+            <a href="home.html">Home</a>
+            <a href="stations.html">Water Stations</a>
+            <a href="orders.html">My Orders</a>
+            <a href="index.html">Log In</a>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <h1>Track Your Order</h1>
+        <p>Check the current status of your order.</p>
+    </section>
+
+    <main class="container">
+
+        <section class="search-box">
+            <h2>Order Tracking</h2>
+            <p>Enter your order number to check its status.</p>
+
+            <div class="search-area">
+                <input type="text" id="orderNumber" placeholder="Example: AQ123456">
+                <button id="trackButton">Track</button>
+            </div>
+        </section>
+
+        <section id="trackingResult" class="tracking-result"></section>
+
+        <section class="tracking-info">
+            <h2>Order Status Guide</h2>
+
+            <div class="status-guide">
+                <div class="status-item">
+                    <span>1</span>
+                    <h3>Order Received</h3>
+                    <p>Your order has been recorded.</p>
+                </div>
+
+                <div class="status-item">
+                    <span>2</span>
+                    <h3>Preparing</h3>
+                    <p>Your order is being prepared.</p>
+                </div>
+
+                <div class="status-item">
+                    <span>3</span>
+                    <h3>Ready / Out for Delivery</h3>
+                    <p>Your order is ready or on its way.</p>
+                </div>
+
+                <div class="status-item">
+                    <span>4</span>
+                    <h3>Completed</h3>
+                    <p>Your order has been completed.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Lambunao AquaLink</p>
+        <a href="orders.html">Back to My Orders</a>
+    </footer>
+
+    <script src="tracking.js"></script>
+</body>
+
+</html>

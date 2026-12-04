@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaLink - Station Details</title>
+    <link rel="stylesheet" href="details.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="home.html" class="logo">
+            <img src="images/logo.png" alt="AquaLink">AquaLink
+        </a>
+
+        <button class="menu-button" id="menuButton">☰</button>
+
+        <nav id="navigation">
+            <a href="home.html">🏠Home</a>
+            <a href="stations.html">💧Water Stations</a>
+            <a href="cart.html">🛒My Cart</a>
+            <a href="index.html">👤Log In</a>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <h1>Water Station Details</h1>
+        <p>Explore station information and available products.</p>
+    </section>
+
+    <main class="container">
+
+        <a href="stations.html" class="back-button">← Back to Stations</a>
+
+        <section class="station-details">
+            <img id="stationImage" src="images/water-jug.jpg" alt="Water Station">
+
+            <div class="station-info">
+                <span class="badge">Water Refilling Station</span>
+                <h2 id="stationName">Station Name</h2>
+                <p id="stationLocation">📍 Lambunao, Iloilo</p>
+                <p id="stationDescription">
+                    Water station information.
+                </p>
+            </div>
+        </section>
+
+        <section class="products">
+            <h2>Available Products</h2>
+            <p class="subtitle">Select a product to add it to your cart.</p>
+
+            <div class="product-grid">
+
+                <article class="product-card">
+                    <div class="product-icon">💧</div>
+                    <h3>Refilled Water Jug</h3>
+                    <p>Standard water jug refill</p>
+                    <h4>₱30.00</h4>
+                    <button onclick="addToCart('Refilled Water Jug', 30)">
+                    Add to Cart
+                </button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-icon">🫙</div>
+                    <h3>Container Refill</h3>
+                    <p>Water refill for your own container</p>
+                    <h4>₱25.00</h4>
+                    <button onclick="addToCart('Container Refill', 25)">
+                    Add to Cart
+                </button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-icon">🚰</div>
+                    <h3>Distilled Water</h3>
+                    <p>Distilled water refill</p>
+                    <h4>₱35.00</h4>
+                    <button onclick="addToCart('Distilled Water', 35)">
+                    Add to Cart
+                </button>
+                </article>
+
+            </div>
+        </section>
+
+        <div class="cart-link">
+            <a href="cart.html">View My Shopping Cart →</a>
+        </div>
+
+        <p id="message"></p>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Lambunao AquaLink</p>
+    </footer>
+
+    <script src="details.js"></script>
+</body>
+
+</html>

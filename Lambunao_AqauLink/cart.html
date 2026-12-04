@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaLink - Shopping Cart</title>
+    <link rel="stylesheet" href="cart.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="home.html" class="logo">
+            <img src="images/logo.png" alt="AquaLink">AquaLink
+        </a>
+
+        <button class="menu-button" id="menuButton">☰</button>
+
+        <nav id="navigation">
+            <a href="home.html">🏠Home</a>
+            <a href="stations.html">💧Water Stations</a>
+            <a href="cart.html" class="active">🛒My Cart</a>
+            <a href="index.html">👤Log In</a>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <h1>My Shopping Cart</h1>
+        <p>Review your selected water products.</p>
+    </section>
+
+    <main class="container">
+
+        <h2>Cart Items</h2>
+
+        <div id="cartItems"></div>
+
+        <section class="summary">
+            <h2>Order Summary</h2>
+
+            <div class="summary-row">
+                <span>Total Items</span>
+                <strong id="totalItems">0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Total Amount</span>
+                <strong id="totalAmount">₱0.00</strong>
+            </div>
+
+            <button id="checkoutButton">Proceed to Checkout</button>
+
+            <a href="stations.html" class="continue-button">
+            Continue Shopping
+        </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Lambunao AquaLink</p>
+    </footer>
+
+    <script src="cart.js"></script>
+</body>
+
+</html>
